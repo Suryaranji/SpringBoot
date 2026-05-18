@@ -1,0 +1,28 @@
+site_name: Spring Boot Learning
+site_description: Spring Boot from scratch — starting with only Java knowledge
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+  palette:
+    scheme: default
+    primary: indigo
+
+nav:
+  - Home: index.md
+  - Basics:
+    - basics/index.md
+    - Project Setup: basics/project-setup.md
+    - Auto Configuration: basics/auto-configuration.md
+  - Spring Core:
+    - core/index.md
+  - Spring Web:
+    - web/index.md
+  - Spring Data JPA:
+    - data/index.md
+  - Spring Security:
+    - security/index.md
